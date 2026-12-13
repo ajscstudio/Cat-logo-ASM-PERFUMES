@@ -1255,6 +1255,7 @@ Volver
 <a href="https://wa.me/573018738631" target="_blank" class="footer-social-btn"><svg viewBox="0 0 24 24"><path d="M.057 24l1.687-6.163c-1.041-1.804-1.588-3.849-1.587-5.946.003-6.556 5.338-11.891 11.893-11.891 3.181.001 6.167 1.24 8.413 3.488 2.245 2.248 3.481 5.236 3.48 8.414-.003 6.557-5.338 11.892-11.893 11.892-1.99-.001-3.951-.5-5.688-1.448l-6.305 1.654zm6.597-3.807c1.676.995 3.276 1.591 5.392 1.592 5.448 0 9.886-4.434 9.889-9.885.002-5.462-4.415-9.89-9.881-9.892-5.452 0-9.887 4.434-9.889 9.884-.001 2.225.651 3.891 1.746 5.634l-.999 3.648 3.742-.981z"/></svg></a>
 </div>
 </div>
+</div>
 <div class="footer-bottom">
 ©️ 2026 ASMperfumes. Todos los derechos reservados.
 </div>
@@ -1278,7 +1279,7 @@ const perfumes = [
 { id: 10, nombre: "Habik", marca: "Lattafa", genero: "masculino", presentacion: "3.4 oz", concentracion: "EDP", precioNum: 180000, precioStr: "$ 180.000 COP", img: "HABIK.JPG", visible: true, agotado: false },
 { id: 11, nombre: "9 PM", marca: "Afnan", genero: "masculino", presentacion: "3.4 oz", concentracion: "EDP", precioNum: 250000, precioStr: "$ 250.000 COP", img: "9PMELIXIR.JPG", visible: true, agotado: true },
 { id: 12, nombre: "Odyssey Artisto Red Edition", marca: "Lattafa", genero: "masculino", presentacion: "3.4 oz", concentracion: "EDP", precioNum: 230000, precioStr: "$ 230.000 COP", img: "ARTISTO.JPG", visible: true, agotado: true },
-{ id: 13, nombre: "Hawas", marca: "Rasasi", genero: "masculino", presentacion: "3.4 oz", concentracion: "EDP", precioNum: 230000, precioStr: "$ 230.000 COP", img: "HAWASFORHIM.JPG", destacado: true, visible: true, agotado: false},
+{ id: 13, nombre: "Hawas", marca: "Rasasi", genero: "masculino", presentacion: "3.4 oz", concentracion: "EDP", precioNum: 230000, precioStr: "$ 230.000 COP", img: "HAWASFORHIM.JPG", destacado: true, visible: true, agotado: false },
 { id: 14, nombre: "ARMAF Ventana Pour Homme", marca: "Armaf", genero: "masculino", presentacion: "3.4 oz", concentracion: "EDP", precioNum: 190000, precioStr: "$ 190.000 COP", img: "VENTANA.JPG", visible: true, agotado: false },
 { id: 15, nombre: "Nautica", marca: "Nautica", genero: "masculino", presentacion: "3.3 oz", concentracion: "EDT", precioNum: 110000, precioStr: "$ 110.000 COP", img: "NAUTICACLASSIC.JPG", visible: true, agotado: true },
 { id: 16, nombre: "Odyssey Eau De Montagne", marca: "Lattafa", genero: "masculino", presentacion: "3.4 oz", concentracion: "EDP", precioNum: 190000, precioStr: "$ 190.000 COP", img: "ODISSEYMONTAGNE.JPG", destacado: true, visible: true, agotado: true },
@@ -1292,8 +1293,8 @@ const perfumes = [
 { id: 22, nombre: "The Kingdom", marca: "Lattafa", genero: "femenino", presentacion: "3.4 oz", concentracion: "EDP", precioNum: 190000, precioStr: "$ 190.000 COP", img: "THEKINGDOM.JPG", visible: true, agotado: false },
 
 /* PERFUMES UNISEX */
-{ id: 23, nombre: "Fakhar Gold", marca: "Lattafa", genero: "unisex", presentacion: "3.4 oz", concentracion: "EDP", precioNum: 190000, precioStr: "$ 190.000 COP", img: "FAKHARGOLD.JPG", visible: true, agotado: false},
-{ id: 24, nombre: "Amber Oud Gold Edition", marca: "Al Haramain", genero: "Unisex", presentacion: "2.03 oz", concentracion: "EDP", precioNum: 290000, precioStr: "$ 290.000 COP", img: "amberoud.jpg", destacado: true, visible: true, agotado: false },
+{ id: 23, nombre: "Fakhar Gold", marca: "Lattafa", genero: "unisex", presentacion: "3.4 oz", concentracion: "EDP", precioNum: 190000, precioStr: "$ 190.000 COP", img: "FAKHARGOLD.JPG", visible: true, agotado: false },
+{ id: 24, nombre: "Amber Oud Gold Edition", marca: "Al Haramain", genero: "unisex", presentacion: "2.03 oz", concentracion: "EDP", precioNum: 290000, precioStr: "$ 290.000 COP", img: "amberoud.jpg", destacado: true, visible: true, agotado: false },
 { id: 25, nombre: "Khamrah", marca: "Lattafa", genero: "unisex", presentacion: "3.4 oz", concentracion: "EDP", precioNum: 180000, precioStr: "$ 180.000 COP", img: "KHAMRAH.JPG", visible: true, agotado: false },
 { id: 26, nombre: "Khamrah Dukhan", marca: "Lattafa", genero: "unisex", presentacion: "3.4 oz", concentracion: "EDP", precioNum: 210000, precioStr: "$ 210.000 COP", img: "DUKHAM.JPG", visible: true, agotado: false },
 { id: 27, nombre: "Odyssey Mandarin Sky Elixir", marca: "Lattafa", genero: "unisex", presentacion: "3.4 oz", concentracion: "EDP", precioNum: 250000, precioStr: "$ 250.000 COP", img: "MANDARINELIXIR.JPG", visible: true, agotado: false },
@@ -1448,7 +1449,7 @@ function showHome() {
 hideAllViews();
 document.getElementById('hero-carousel').style.display = 'block';
 document.getElementById('home-view').style.display = 'block';
-document.getElementById('floating-back-btn').style.display = 'none'; // Oculta el botón flotante en inicio
+document.getElementById('floating-back-btn').style.display = 'none';
 window.scrollTo({ top: 0, behavior: 'instant' });
 }
 
@@ -1456,7 +1457,7 @@ function openSkincareCategory(catKey) {
 currentCategoryFilter = catKey;
 hideAllViews();
 document.getElementById('catalogo-vista').style.display = 'block';
-document.getElementById('floating-back-btn').style.display = 'flex'; // Muestra el botón flotante
+document.getElementById('floating-back-btn').style.display = 'flex';
 
 const titleEl = document.getElementById('catalogo-title');
 const subTitleEl = document.getElementById('catalogo-subtitle');
@@ -1507,7 +1508,7 @@ function filterPerfumes(cat) {
 currentCategoryFilter = cat;
 hideAllViews();
 document.getElementById('catalogo-vista').style.display = 'block';
-document.getElementById('floating-back-btn').style.display = 'flex'; // Muestra el botón flotante
+document.getElementById('floating-back-btn').style.display = 'flex';
 
 const titleEl = document.getElementById('catalogo-title');
 const subTitleEl = document.getElementById('catalogo-subtitle');
@@ -1532,9 +1533,13 @@ window.scrollTo({ top: 0, behavior: 'instant' });
 
 function applyFiltersAndSort() {
 let result = perfumes.filter(p => p.visible !== false);
+const brandVal = document.getElementById('brand-filter-select').value;
 
+if (brandVal !== 'todos') {
+result = result.filter(p => p.marca.toLowerCase() === brandVal.toLowerCase());
+} else {
 if (currentCategoryFilter === 'masculino' || currentCategoryFilter === 'femenino' || currentCategoryFilter === 'unisex') {
-result = result.filter(p => p.genero === currentCategoryFilter);
+result = result.filter(p => p.genero.toLowerCase() === currentCategoryFilter);
 } else if (currentCategoryFilter === 'eos') {
 result = result.filter(p => p.marca === 'EOS');
 } else if (currentCategoryFilter === 'bathbody') {
@@ -1542,14 +1547,10 @@ result = result.filter(p => p.marca === 'Bath & Body Works' && p.subcategoria ==
 } else if (currentCategoryFilter === 'vaseline') {
 result = result.filter(p => p.marca === 'Vaseline' && p.subcategoria === currentVaselineSubcategory);
 }
+}
 
 if (currentSearchQuery) {
 result = result.filter(p => p.nombre.toLowerCase().includes(currentSearchQuery) || p.marca.toLowerCase().includes(currentSearchQuery));
-}
-
-const brandVal = document.getElementById('brand-filter-select').value;
-if (brandVal !== 'todos') {
-result = result.filter(p => p.marca.toLowerCase() === brandVal.toLowerCase());
 }
 
 const sortVal = document.getElementById('sort-select').value;
@@ -1582,7 +1583,7 @@ if (!p) return;
 
 hideAllViews();
 document.getElementById('detalle-vista').style.display = 'block';
-document.getElementById('floating-back-btn').style.display = 'flex'; // Muestra el botón flotante
+document.getElementById('floating-back-btn').style.display = 'flex';
 
 const generoTexto = p.genero === 'masculino' ? 'hombre' : (p.genero === 'femenino' ? 'mujer' : 'unisex');
 const concTexto = p.concentracion ? `en concentración ${p.concentracion}` : 'exclusiva';
@@ -1647,7 +1648,7 @@ hideAllViews();
 document.getElementById('info-title').textContent = data.title;
 document.getElementById('info-content').innerHTML = data.content;
 document.getElementById('info-vista').style.display = 'block';
-document.getElementById('floating-back-btn').style.display = 'flex'; // Muestra el botón flotante
+document.getElementById('floating-back-btn').style.display = 'flex';
 window.scrollTo({ top: 0, behavior: 'instant' });
 }
 
@@ -1661,7 +1662,7 @@ if (span) span.textContent = detailQtyValue;
 
 function addDetailToCart(id) {
 const product = perfumes.find(p => p.id === id);
-if (product.agotado) return;
+if (!product || product.agotado) return;
 
 const existing = cart.find(item => item.id === id);
 if (existing) {
@@ -1703,7 +1704,7 @@ document.getElementById('toast-notification').classList.remove('show');
 
 function addToCart(id) {
 const product = perfumes.find(p => p.id === id);
-if (product.agotado) return;
+if (!product || product.agotado) return;
 
 const existing = cart.find(item => item.id === id);
 if (existing) {
